@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="dashboard-3.css">
+</head>
+
+<body>
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+            <img src="./images/image1.png" alt="image 1">
+            <p class="menu-title">Main Menu</p>
+            <ul class="menu">
+                <li class="active"><i class="fas fa-th-large"></i> Dashboard</li>
+                <li><i class="far fa-lightbulb"></i> Dashboard Light</li>
+                <li><i class="fas fa-utensils"></i> Food Order</li>
+                <li><i class="far fa-star"></i> Favorite Menu</li>
+                <li><i class="far fa-envelope"></i> Message</li>
+                <li><i class="fas fa-history"></i> Order History</li>
+                <li><i class="far fa-bell"></i> Notification</li>
+                <li><i class="fas fa-receipt"></i> Bill</li>
+                <li><i class="fas fa-cog"></i> Setting</li>
+            </ul>
+        </div>
+        <!-- MAIN CONTENT -->
+        <main class="content">
+
+            <!-- NAVBAR -->
+            <header class="navbar">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="What do you want to eat today">
+                </div>
+
+                <div class="profile">
+                    <span>Joshua</span>
+                    <img src="./images/image6.png" alt="User">
+                </div>
+            </header>
+
+            <section class="dashboard">
+                <div class="settings">
+
+                    <!-- SIDEBAR -->
+                    <div class="settings-sidebar">
+                        <div class="item active">
+                            <h4>Account</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+
+                        <div class="item">
+                            <h4>Notification</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+
+                        <div class="item">
+                            <h4>Security</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+
+                        <div class="item">
+                            <h4>Payment</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+
+                        <div class="item">
+                            <h4>Help</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+
+                        <div class="item">
+                            <h4>Privacy Policy</h4>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        </div>
+                    </div>
+
+                    <!-- CONTENT -->
+                    <div class="content">
+                        <h2>Account</h2>
+                        <p>Photo profile</p>
+
+                        <div class="profile">
+                            <img src="./images/image18.png" alt="User">
+                            <div class="profile-actions">
+                                <button class="btn-outline">Choose File</button>
+                                <span class="remove">Remove</span>
+                            </div>
+                        </div>
+
+                        <div class="form">
+                            <div class="field">
+                                <label>Username</label>
+                                <input type="text" value="Jordan Nico">
+                            </div>
+
+                            <div class="field">
+                                <label>Phone</label>
+                                <input type="text" value="+123456789">
+                            </div>
+
+                            <div class="field">
+                                <label>Email address</label>
+                                <input type="email" value="ordanico@mail.com">
+                            </div>
+
+                            <div class="field">
+                                <label>Password</label>
+                                <input type="password" value="password">
+                            </div>
+
+                            <div class="field">
+                                <label>Your Location</label>
+                                <div class="map"><iframe
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23997.156709918437!2d19.818698!3d41.327546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1350310a25f4f0b9%3A0x7fcb1f1fefed3b7d!2sTirana%2C%20Albania!5e0!3m2!1sen!2s!4v1700000000000"
+                                        loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade">
+                                    </iframe></div>
+                            </div>
+
+                            <div class="field">
+                                <label>Address Details</label>
+                                <textarea></textarea>
+                            </div>
+                        </div>
+
+                        <button class="save">Save Setting</button>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
